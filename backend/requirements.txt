@@ -1,0 +1,13 @@
+tensorflow
+numpy
+librosa
+scikit-learn
+joblib
+Flask
+Flask-SocketIO
+python-socketio
+eventlet  # A production-ready WebSocket server
+scipy
+pydub
+assemblyai
+python-dotenv
